@@ -1,0 +1,5 @@
+aiogram
+redis==5.2.1
+requests
+pydantic
+pydantic-settings
